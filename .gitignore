@@ -1,0 +1,23 @@
+# Output and temporary files — never commit these
+output/
+input/
+music/
+processed_inputs/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+api_key.txt
+CLAUDE.md
+PROMPT.md
+
+# PyInstaller build artifacts
+build/
+*.exe
+*.spec
+
+# Keep folder structure
+!output/.gitkeep
+!input/.gitkeep
+!music/.gitkeep
